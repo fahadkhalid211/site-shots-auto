@@ -140,15 +140,6 @@ for (const url of urls) {
     await new Promise(r => setTimeout(r, 800));
 
     const now = new Date();
-    const stamp = now.toISOString().replace('T', ' ').slice(0, 19) + ' UTC';
-    if (cfg.timestamp !== false) {
-      await page.evaluate((u, s) => {
-        const d = document.createElement('div');
-        d.style.cssText = 'position:relative;background:#000;color:#fff;font:11px/1.4 monospace;padding:6px 8px;z-index:2147483647;word-break:break-all';
-        d.textContent = u + '  |  ' + s;
-        document.body.prepend(d);
-      }, url, stamp);
-    }
 
     const slug = (new URL(url).pathname.replace(/\W+/g, '_').replace(/^_|_$/g, '') || 'home');
     const file = `${slug}.png`;

@@ -2,9 +2,8 @@
   "site": "https://quiddle.com",
   "device": "iPhone 15 Pro",
   "capture": "full",
-  "frame": true,
+  "frame": false,
   "frame_bg": "#e9edf3",
-  "timestamp": true,
   "post_types": [
     "post",
     "page",
